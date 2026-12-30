@@ -1,38 +1,19 @@
-<div dir="rtl">
-  
-# ایزی صراف - این برنامه به درون برنامه PBOX انتقال یافت.
-  
-برنامه ای کاربردی برای نمایش قیمت لحظه ای ارز ، سکه و طلا 
+<div dir="rtl" lang="fa">
 
+# ایزی صراف برای ویندوز
 
-#### 🖼 تصاویر:
-<div align="center">
-<img src="https://pne-team.ir/easy-saraf/images/home.png" width="400">
-<img src="https://pne-team.ir/easy-saraf/images/Arz.png" width="400">
-</div>
+امکانات ایزی صراف به [PBOX](https://github.com/nima-globals/pbox) منتقل شده است. این مخزن نسخهٔ مستقل قبلی را برای نمایش قیمت ارز، سکه و طلا نگه می‌دارد.
 
-<div align="center">
-<a href="https://idpay.ir/nimaglobals">Donate Me</a>
-<br>
-  <img src="https://img.shields.io/github/downloads/nima-globals/easy-saraf/total.svg" alt="total" >
+## نسخهٔ مستقل
 
-<img src="https://img.shields.io/github/stars/nima-globals/easy-saraf" alt="stars">
-</div>
+فایل `easy-saraf.exe` در [انتشار V1.0](https://github.com/nima-globals/easy-saraf/releases/tag/V1.0) قرار دارد. برای دیدن فهرست قیمت‌ها، در برنامه یکی از گروه‌های ارز، سکه یا طلا را انتخاب کنید. دریافت داده از سرویس قیمت‌ها ممکن است کمی طول بکشد.
 
-### نحوه استفاده:
-برنامه را دانلود کنید و باز کنید حالا روی هر لیستی که دوست دارید کلیک کنید و قیمت همان لحظه را مشاهده کنید 
+این نسخه برای دریافت قیمت به اینترنت وابسته است. اگر فهرست خالی ماند یا زمان به‌روزرسانی مشخص نبود، قیمت نمایش‌داده‌شده را به‌روز فرض نکنید.
 
-بخاطر دریافت قیمت (ارز ، طلا و سکه) لحظه ای ممکن است باز شدن لیست ها کنی طول بکشد 
+## دربارهٔ مخزن
 
-## 📥 دانلود
-دانلود: [releases](https://github.com/nima-globals/easy-saraf/releases)
+در این مخزن فایل اجرایی ویندوز و [مجوز MIT](LICENSE) قرار دارند. کد منبع برنامه در این نسخهٔ مخزن موجود نیست.
 
-| Platform |
-| ------------- |
-| Windows  |
-
-## 🦠 نتیجه آنتی ویروس 
-
-شما میتوانید نتیجه آنتی ویروس را در  [اینجا](https://www.virustotal.com/gui/file/676b8f73490092aa7f214a163db9d3512412ad92ad9ce559a405c176f50c4612?nocache=1) مشاهده کنید 
+[نیما ابراهیمی](https://github.com/nima-globals) · [انتشارهای PBOX](https://github.com/nima-globals/pbox/releases)
 
 </div>
